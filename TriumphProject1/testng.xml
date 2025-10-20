@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"> -->
+
+<suite name="Suite">
+		
+  <listeners>
+	<listener class-name="utilities.ExtentReportGenerator"></listener>
+</listeners>
+  <test name="ChromeTest">
+    <classes>
+      <class name="testCases.TestCase_001_BikeWala_Validation"/>
+      <class name="testCases.TestCase_002_Triumph_Validation"/>
+    </classes>
+  </test>
+  
+</suite> <!-- Suite -->

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="utilities.ExtentReportGenerator"/>
+  </listeners>
+  <test thread-count="5" name="ChromeTest(failed)">
+    <classes>
+      <class name="testCases.TestCase_002_Triumph_Validation">
+        <methods>
+          <include name="validateBikeData"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testCases.TestCase_002_Triumph_Validation -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
